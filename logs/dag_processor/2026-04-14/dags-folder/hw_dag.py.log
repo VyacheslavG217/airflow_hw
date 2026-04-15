@@ -1,0 +1,868 @@
+{"timestamp":"2026-04-14T16:05:36.088074Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:05:39.155517Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:05:39.156259Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:05:39.164019Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:05:39.159733Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:05:39.165671Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:06:09.567271Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:06:12.652838Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:06:12.654538Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:06:12.655233Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:06:12.647008Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:06:12.663002Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:06:42.991058Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:06:43.922852Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:06:43.923315Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:06:43.954722Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:06:43.927305Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:06:43.932269Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:07:14.149828Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:07:15.234223Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:07:15.234575Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:07:15.268443Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:07:15.238329Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:07:15.243801Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:07:46.170215Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:07:47.111505Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:07:47.112251Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:07:47.129911Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:07:47.114285Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:07:47.119174Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:08:17.858701Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:08:18.802711Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:08:18.803115Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:08:18.828856Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:08:18.807248Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:08:18.813896Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:08:49.223068Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:08:50.219790Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:08:50.220318Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:08:50.226493Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:08:50.224140Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:08:50.227987Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:09:20.447193Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:09:21.533615Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:09:21.534212Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:09:21.544011Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:09:21.537911Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:09:21.545561Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:09:52.262748Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:09:53.522298Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:09:53.523017Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:09:53.523586Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:09:53.391047Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:09:53.398655Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:10:23.737734Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:10:25.059623Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:10:25.060077Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:10:25.066655Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:10:25.064152Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:10:25.069829Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:10:55.726532Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:10:56.630516Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:10:56.631012Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:10:56.646571Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:10:56.633855Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:10:56.639160Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:11:26.965094Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:11:27.876403Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:11:27.876742Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:11:27.911084Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:11:27.880142Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:11:27.885614Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:11:58.568785Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:11:59.745124Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:11:59.746274Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:11:59.746726Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:11:59.744998Z","level":"error","event":"Failed to import: /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":415,"error_detail":[{"exc_type":"TypeError","exc_value":"DAG.__init__() got an unexpected keyword argument 'schedule_interval'","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":405,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/hw_dag.py","lineno":28,"name":"<module>"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-14T16:11:59.754874Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:12:06.852219Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:12:08.595219Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:12:08.596134Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:12:08.596722Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:12:08.537082Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:12:38.914881Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:12:40.164957Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:12:40.165962Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:12:40.166557Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:12:40.124246Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:13:10.953828Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:13:12.201745Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:13:12.202597Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:13:12.203060Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:13:12.202658Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:13:42.431152Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:13:43.483439Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:13:43.484373Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:13:43.484894Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:13:43.469019Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:14:13.681265Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:14:14.640467Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:14:14.640953Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:14:14.653858Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:14:14.646870Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:15:11.269545Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:15:12.502932Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:15:12.503423Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:15:12.515298Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:15:12.511701Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:15:43.354825Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:15:44.254663Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:15:44.255107Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:15:44.262477Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:15:44.261041Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:16:14.552655Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:16:15.556031Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:16:15.556493Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:16:15.563580Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:16:15.563709Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:18:28.750663Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:18:32.018758Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:18:32.019926Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:18:32.023265Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:18:32.001419Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:19:02.206976Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:19:03.240717Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:19:03.241473Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:19:03.241844Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:19:03.226687Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:19:33.395115Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:19:34.345027Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:19:34.345332Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:19:34.362040Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:19:34.352181Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:20:05.286396Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:20:06.258476Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:20:06.259633Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:20:06.260083Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:20:06.261881Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:20:37.203345Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:20:38.265719Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:20:38.267016Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:20:38.276597Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:20:38.275902Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:21:08.396239Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:21:09.337005Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:21:09.337386Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:21:09.343043Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:21:09.344731Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:21:39.500447Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:21:40.466698Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:21:40.466982Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:21:40.474498Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:21:40.473612Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:36:13.455518Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:36:16.931924Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:36:16.932371Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:36:16.940841Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:36:16.939611Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:36:47.446459Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:36:48.355403Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:36:48.355870Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:36:48.367234Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:36:48.361946Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:37:18.619180Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:37:19.529096Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:37:19.529605Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:37:19.536902Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:37:19.535899Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:37:49.861732Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:37:50.733129Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:37:50.733492Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:37:50.762440Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:37:50.738582Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:38:21.532315Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:38:22.413367Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:38:22.413800Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:38:22.435185Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:38:22.418942Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:38:53.233549Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:38:54.229315Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:38:54.229703Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:38:54.250599Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:38:54.236416Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:39:25.206548Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:39:26.415439Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:39:26.416306Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:39:26.416858Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:39:26.374075Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:39:57.019109Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:39:57.957462Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:39:57.957760Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:39:57.983316Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:39:57.963279Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:40:28.990018Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:40:30.004045Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:40:30.004447Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:40:30.016836Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:40:30.009659Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:41:00.100266Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:41:01.008503Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:41:01.009142Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:41:01.015305Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:41:01.015184Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:41:31.355018Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:41:32.263550Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:41:32.263923Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:41:32.271422Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:41:32.270884Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:42:02.933321Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:42:03.757046Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:42:03.757532Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:42:03.765880Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:42:03.764415Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:42:33.992963Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:42:34.879140Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:42:34.879488Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:42:34.906526Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:42:34.885538Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:43:05.140190Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:43:06.335466Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:43:06.336665Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:43:06.376936Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:43:06.345152Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:43:36.662928Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:43:37.745838Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:43:37.746412Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:43:37.755907Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:43:37.753373Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:44:07.826199Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:44:08.769883Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:44:08.770242Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:44:08.776926Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:44:08.775368Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:44:38.999266Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:44:39.909797Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:44:39.910523Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:44:39.916992Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:44:39.915839Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:45:10.352712Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:45:11.268997Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:45:11.269324Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:45:11.303733Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:45:11.286933Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:45:42.041495Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:45:43.022802Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:45:43.023560Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:45:43.036259Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:45:43.033983Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:46:13.857893Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:46:14.764564Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:46:14.765151Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:46:14.780703Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:46:14.770978Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:46:45.382567Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:46:46.347799Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:46:46.348143Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:46:46.355060Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:46:46.353465Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:47:16.905870Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:47:17.909857Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:47:17.910222Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:47:17.918746Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:47:17.916518Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:47:48.296569Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:47:49.294119Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:47:49.294994Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:47:49.307586Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:47:49.300201Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:48:20.104097Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:48:21.182201Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:48:21.182859Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:48:21.183251Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:48:21.177249Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:48:51.294402Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:48:52.262802Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:48:52.263185Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:48:52.287499Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:48:52.269446Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:49:22.743808Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:49:23.639435Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:49:23.640021Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:49:23.665339Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:49:23.646069Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:49:53.760256Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:49:54.749172Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:49:54.749526Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:49:54.753351Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:49:54.754263Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:50:25.021414Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:50:26.154779Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:50:26.155594Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:50:26.156058Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:50:25.998215Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:50:56.252015Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:50:57.228582Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:50:57.231431Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:50:57.237644Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:50:57.240096Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:51:27.995329Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:51:28.978889Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:51:28.979644Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:51:28.992406Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:51:28.986439Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:51:59.937966Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:52:00.911927Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:52:00.912477Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:52:00.919431Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:52:00.918721Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:52:31.104916Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:52:32.055838Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:52:32.056425Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:52:32.062436Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:52:32.061370Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:53:02.369491Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:53:03.510437Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:53:03.510892Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:53:03.520195Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:53:03.518465Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:53:33.619692Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:53:34.541204Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:53:34.541546Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:53:34.548852Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:53:34.548309Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:56:19.684937Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:56:22.784813Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:56:22.785277Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:56:22.795871Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:56:22.791510Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:56:53.449296Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:56:54.335557Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:56:54.336345Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:56:54.382517Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:56:54.342014Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:57:24.501740Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:57:25.385328Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:57:25.386052Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:57:25.393281Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:57:25.393875Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:57:55.989093Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:57:56.913819Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:57:56.914184Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:57:56.921776Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:57:56.921587Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:58:27.063028Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:58:28.021706Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:58:28.022069Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:58:28.029297Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:58:28.028636Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:58:58.555842Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:58:59.492109Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:58:59.492565Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:58:59.500537Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:58:59.499234Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T16:59:29.768491Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T16:59:30.913846Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:59:30.914320Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:59:30.924039Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T16:59:30.922161Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:00:01.821449Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:00:02.750110Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:00:02.750997Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:00:02.764051Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:00:02.756012Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:00:32.883639Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:00:33.776547Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:00:33.776895Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:00:33.791469Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:00:33.784674Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:01:04.120468Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:01:05.299351Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:01:05.299887Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:01:05.306355Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:01:05.304690Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:01:35.453339Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:01:36.553366Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:01:36.553836Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:01:36.559922Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:01:36.559273Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:02:06.935088Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:02:08.122258Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:02:08.123097Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:02:08.136726Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:02:08.130991Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:02:38.943860Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:02:39.899987Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:02:39.900421Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:02:39.921753Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:02:39.906629Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:03:10.068809Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:03:11.151377Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:03:11.153937Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:03:11.164409Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:03:11.161407Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:03:41.338497Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:03:42.470327Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:03:42.470958Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:03:42.482254Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:03:42.479586Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:04:12.866298Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:04:13.966860Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:04:13.967334Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:04:13.992828Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:04:13.973400Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:04:44.568966Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:04:45.463198Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:04:45.463728Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:04:45.478399Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:04:45.470183Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:05:16.426576Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:05:17.641451Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:05:17.641822Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:05:17.651288Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:05:17.648366Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:05:48.038913Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:05:48.953193Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:05:48.953499Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:05:48.974939Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:05:48.958452Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:06:19.684594Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:06:20.637684Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:06:20.638200Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:06:20.661483Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:06:20.646430Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:06:51.508613Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:06:52.584978Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:06:52.585775Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:06:52.586147Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:06:52.551037Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:07:22.703707Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:07:23.639628Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:07:23.640473Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:07:23.647462Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:07:23.646390Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:07:53.781255Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:07:54.686409Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:07:54.686840Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:07:54.693341Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:07:54.692562Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:08:25.190865Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:08:26.090420Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:08:26.090842Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:08:26.122638Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:08:26.097966Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:08:56.678398Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:08:57.647804Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:08:57.648124Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:08:57.654620Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:08:57.654227Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:09:28.011617Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:09:28.990319Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:09:28.991052Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:09:29.015524Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:09:28.998608Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:09:59.704556Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:10:00.733480Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:10:00.733887Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:10:00.757911Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:10:00.740548Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:10:30.881166Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:10:31.930924Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:10:31.931665Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:10:31.931996Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:10:31.905405Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:11:02.327109Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:11:03.634455Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:11:03.634869Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:11:03.662961Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:11:03.641346Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:11:33.772400Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:11:35.555355Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:11:35.555848Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:11:35.556179Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:11:35.481916Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:12:06.260926Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:12:07.566613Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:12:07.567195Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:12:07.583573Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:12:07.576883Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:12:38.063135Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:12:38.965839Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:12:38.966341Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:12:38.974228Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:12:38.973273Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:13:09.720461Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:13:10.825036Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:13:10.825696Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:13:10.832466Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:13:10.831392Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:13:41.074033Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:13:42.039515Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:13:42.039889Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:13:42.040122Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:13:42.041638Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:14:12.870753Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:14:13.814752Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:14:13.815145Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:14:13.824202Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:14:13.821209Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:14:44.576804Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:14:45.492833Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:14:45.493185Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:14:45.499739Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:14:45.500533Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:15:15.845960Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:15:16.744744Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:15:16.745225Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:15:16.752111Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:15:16.751650Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:15:47.363079Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:15:48.261486Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:15:48.262180Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:15:48.282252Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:15:48.267990Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:16:19.034323Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:16:19.919569Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:16:19.919875Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:16:19.939970Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:16:19.925603Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:16:50.713114Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:16:51.963834Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:16:51.964275Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:16:51.984425Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:16:51.969322Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:17:22.674649Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:17:23.612072Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:17:23.612646Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:17:23.634504Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:17:23.617880Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:17:53.851115Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:17:54.747199Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:17:54.747648Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:17:54.754761Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:17:54.752946Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:18:25.641118Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:18:26.565230Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:18:26.566109Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:18:26.594616Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:18:26.573650Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:18:57.398475Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:18:58.333149Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:18:58.333531Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:18:58.356390Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:18:58.339597Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:19:29.359608Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:19:30.293159Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:19:30.293604Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:19:30.303088Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:19:30.300236Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:20:00.733106Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:20:01.662353Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:20:01.662823Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:20:01.693057Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:20:01.670257Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:20:32.081087Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:20:33.063108Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:20:33.063540Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:20:33.092849Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:20:33.070137Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:21:03.322366Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:21:04.330635Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:21:04.331168Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:21:04.354212Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:21:04.336094Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:21:34.498840Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:21:35.744745Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:21:35.745419Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:21:35.745884Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:21:35.733294Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:22:06.864087Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:22:08.081755Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:22:08.082138Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:22:08.102431Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:22:08.089067Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:22:38.180989Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:22:39.057781Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:22:39.058193Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:22:39.073794Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:22:39.063718Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:23:09.840261Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:23:10.729849Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:23:10.730204Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:23:10.736640Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:23:10.737486Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:23:41.250458Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:23:42.168602Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:23:42.169291Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:23:42.189764Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:23:42.174821Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:24:12.676505Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:24:13.720728Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:24:13.721209Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:24:13.754117Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:24:13.728055Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:24:44.723082Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:24:45.831008Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:24:45.833381Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:24:45.836072Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:24:45.807008Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:25:16.593385Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:25:17.636237Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:25:17.636757Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:25:17.645236Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:25:17.643330Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:25:48.505373Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:25:49.824974Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:25:49.826174Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:25:49.826572Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:25:49.606867Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:26:19.924663Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:26:20.899791Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:26:20.900152Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:26:20.908751Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:26:20.905521Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:26:51.153042Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:26:52.103259Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:26:52.103605Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:26:52.125560Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:26:52.110554Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:27:22.515562Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:27:23.513945Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:27:23.514418Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:27:23.520913Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:27:23.520648Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:27:53.632634Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:27:54.553001Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:27:54.553584Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:27:54.559736Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:27:54.559069Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:28:24.863662Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:28:25.747692Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:28:25.748279Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:28:25.755419Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:28:25.755212Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:28:56.303285Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:28:57.256602Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:28:57.256855Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:28:57.257160Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:28:57.261142Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:29:27.720115Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:29:28.654954Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:29:28.655380Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:29:28.664782Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:29:28.662604Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:29:59.179539Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:30:00.127349Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:30:00.127748Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:30:00.141142Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:30:00.133849Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:30:30.953769Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:30:31.884240Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:30:31.884707Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:30:31.892113Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:30:31.892261Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:31:02.035977Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:31:02.973853Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:31:02.974195Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:31:02.974406Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:31:02.976141Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:31:33.453728Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:31:34.354687Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:31:34.355123Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:31:34.362308Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:31:34.361831Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:32:04.573807Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:32:05.794196Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:32:05.794639Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:32:05.801417Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:32:05.800343Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:32:35.921369Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:32:37.112071Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:32:37.112823Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:32:37.113305Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:32:37.063901Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:33:07.459654Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:33:08.529211Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:33:08.529482Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:33:08.553652Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:33:08.534670Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:33:38.833364Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:33:39.840186Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:33:39.840855Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:33:39.841236Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:33:39.833752Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:34:09.945061Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:34:10.890503Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:34:10.891150Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:34:10.897372Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:34:10.896192Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:34:41.452813Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:34:42.318997Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:34:42.319365Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:34:42.326685Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:34:42.325545Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:35:12.600327Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:35:13.505733Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:35:13.506401Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:35:13.529009Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:35:13.513153Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:35:43.888989Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:35:44.874778Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:35:44.875163Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:35:44.882117Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:35:44.880569Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:36:15.719660Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:36:16.597350Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:36:16.597917Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:36:16.605720Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:36:16.604501Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:36:47.397626Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:36:48.290215Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:36:48.290643Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:36:48.315086Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:36:48.295680Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:37:18.563069Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:37:19.533943Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:37:19.534527Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:37:19.556681Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:37:19.540343Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:37:49.644084Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:37:50.569443Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:37:50.569892Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:37:50.615578Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:37:50.576216Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:38:20.891325Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:38:21.846074Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:38:21.846479Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:38:21.855015Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:38:21.852394Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:38:52.103300Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:38:53.012089Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:38:53.012702Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:38:53.030977Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:38:53.018823Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:39:23.481301Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:39:24.620491Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:39:24.621171Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:39:24.644577Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:39:24.627611Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:39:54.789870Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:39:55.720011Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:39:55.720369Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:39:55.727313Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:39:55.726081Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:40:25.828119Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:40:26.720102Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:40:26.720706Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:40:26.728656Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:40:26.725179Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:40:57.195225Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:40:58.144466Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:40:58.145232Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:40:58.145689Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:40:58.147028Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:41:28.534586Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:41:29.778068Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:41:29.778724Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:41:29.816878Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:41:29.786890Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:41:59.957980Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:42:01.040332Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:42:01.040901Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:42:01.047001Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:42:01.049159Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:42:31.240359Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:42:32.248594Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:42:32.249196Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:42:32.255702Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:42:32.254918Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:43:02.541242Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:43:03.457604Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:43:03.458023Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:43:03.479574Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:43:03.464364Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:43:34.011241Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:43:35.013130Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:43:35.013559Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:43:35.035156Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:43:35.019487Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:44:05.249582Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:44:06.347496Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:44:06.348009Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:44:06.357453Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:44:06.353503Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:44:36.463367Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:44:37.591398Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:44:37.591839Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:44:37.600215Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:44:37.599015Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:45:07.838586Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:45:08.792122Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:45:08.792651Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:45:08.815051Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:45:08.799544Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:45:39.164364Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:45:40.303983Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:45:40.304381Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:45:40.317719Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:45:40.310473Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:46:10.928949Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:46:11.802881Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:46:11.803300Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:46:11.810369Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:46:11.809284Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:46:42.054498Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:46:42.981491Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:46:42.981947Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:46:42.990281Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:46:42.990390Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:47:13.672139Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:47:14.605582Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:47:14.605857Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:47:14.614372Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:47:14.611225Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:47:45.232848Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:47:46.236159Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:47:46.236744Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:47:46.244092Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:47:46.243497Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:48:16.685145Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:48:17.636645Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:48:17.636957Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:48:17.644006Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:48:17.641118Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:48:48.149478Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:48:49.477643Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:48:49.478251Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:48:49.490883Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:48:49.485336Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:49:19.792941Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:49:21.161426Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:49:21.161957Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:49:21.162536Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:49:21.165471Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:49:51.259689Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:49:52.183439Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:49:52.183795Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:49:52.190559Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:49:52.191761Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:50:23.250748Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:50:24.393501Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:50:24.393932Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:50:24.426414Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:50:24.401771Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:50:54.646188Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:50:55.863895Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:50:55.864475Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:50:55.920080Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:50:55.875749Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:51:26.282228Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:51:27.271691Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:51:27.271980Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:51:27.280308Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:51:27.278825Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:51:58.086893Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:51:59.000648Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:51:59.001226Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:51:59.022292Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:51:59.007995Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:52:29.376603Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:52:30.410049Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:52:30.410553Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:52:30.417410Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:52:30.416789Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T17:53:00.557658Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T17:53:01.518501Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:53:01.518961Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:53:01.525392Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-14T17:53:01.524661Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}

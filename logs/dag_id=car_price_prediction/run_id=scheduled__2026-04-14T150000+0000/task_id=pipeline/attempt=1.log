@@ -1,0 +1,138 @@
+{"timestamp":"2026-04-15T08:46:44.348988Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 226. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-15T08:46:46.691469Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-15T08:46:46.718384Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-15T08:46:52.719977Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:52.720723Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:52.724663Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:52.731828Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-15T08:46:52.794419Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:52.795333Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:52.796190Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:52.796872Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.744541Z","level":"error","event":"Task failed with exception","logger":"task","filename":"task_runner.py","lineno":1186,"error_detail":[{"exc_type":"ValueError","exc_value":"\nAll the 4 fits failed.\nIt is very likely that your model is misconfigured.\nYou can try to debug the error by setting error_score='raise'.\n\nBelow are more details about the failures:\n--------------------------------------------------------------------------------\n4 fits failed with the following error:\nTraceback (most recent call last):\n  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/model_selection/_validation.py\", line 833, in _fit_and_score\n    estimator.fit(X_train, y_train, **fit_params)\n  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/base.py\", line 1336, in wrapper\n    return fit_method(estimator, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/pipeline.py\", line 621, in fit\n    self._final_estimator.fit(Xt, y, **last_step_params[\"fit\"])\n  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/base.py\", line 1336, in wrapper\n    return fit_method(estimator, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py\", line 1208, in fit\n    raise ValueError(\nValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme.\n","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1112,"name":"run"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1528,"name":"_execute_task"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py","lineno":417,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":228,"name":"execute"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":251,"name":"execute_callable"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py","lineno":82,"name":"run"},{"filename":"/opt/airflow/modules/pipeline.py","lineno":115,"name":"pipeline"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/utils/_param_validation.py","lineno":218,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/model_selection/_validation.py","lineno":651,"name":"cross_val_score"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/utils/_param_validation.py","lineno":218,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/model_selection/_validation.py","lineno":393,"name":"cross_validate"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/sklearn/model_selection/_validation.py","lineno":479,"name":"_warn_or_raise_about_fit_failures"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-15T08:46:53.778012Z","level":"info","event":"Task instance in failure state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.778476Z","level":"info","event":"Task start","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.778895Z","level":"info","event":"Task:<Task(PythonOperator): pipeline>","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.798261Z","level":"info","event":"Failure caused by","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.798907Z","level":"info","event":"All the 4 fits failed.","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.799569Z","level":"info","event":"It is very likely that your model is misconfigured.","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.800053Z","level":"info","event":"You can try to debug the error by setting error_score='raise'.","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.800506Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.800919Z","level":"info","event":"Below are more details about the failures:","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.801210Z","level":"info","event":"--------------------------------------------------------------------------------","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.801483Z","level":"info","event":"4 fits failed with the following error:","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.801851Z","level":"info","event":"Traceback (most recent call last):","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.802170Z","level":"info","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/model_selection/_validation.py\", line 833, in _fit_and_score","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.802524Z","level":"info","event":"    estimator.fit(X_train, y_train, **fit_params)","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.802829Z","level":"info","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/base.py\", line 1336, in wrapper","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.803178Z","level":"info","event":"    return fit_method(estimator, *args, **kwargs)","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.803563Z","level":"info","event":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.803778Z","level":"info","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/pipeline.py\", line 621, in fit","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.804031Z","level":"info","event":"    self._final_estimator.fit(Xt, y, **last_step_params[\"fit\"])","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.804297Z","level":"info","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/base.py\", line 1336, in wrapper","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.804515Z","level":"info","event":"    return fit_method(estimator, *args, **kwargs)","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.804739Z","level":"info","event":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.804938Z","level":"info","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py\", line 1208, in fit","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.805240Z","level":"info","event":"    raise ValueError(","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.805466Z","level":"info","event":"ValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme.","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:46:53.805702Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:16.229809Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 84. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-15T08:58:17.622286Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-15T08:58:17.628318Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-15T08:58:21.444753Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:21.447287Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:21.474755Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:21.475229Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-15T08:58:21.540577Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:21.541885Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:21.543636Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:21.545264Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:58:23.351834Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7771, acc_std: 0.0074","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T08:58:59.541156Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7756, acc_std: 0.0054","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T08:59:19.928068Z","level":"info","event":"model: SVC, acc_mean: 0.7871, acc_std: 0.0042","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T08:59:19.928579Z","level":"info","event":"best model: SVC, accuracy: 0.7871","logger":"root","filename":"pipeline.py","lineno":121}
+{"timestamp":"2026-04-15T08:59:27.650940Z","level":"info","event":"Model is saved as /opt/airflow/data/models/cars_pipe_202604150859.pkl","logger":"root","filename":"pipeline.py","lineno":129}
+{"timestamp":"2026-04-15T08:59:27.657316Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-15T08:59:27.697767Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:59:27.698691Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-15T08:59:27.699770Z","level":"info","event":"Task operator:<Task(PythonOperator): pipeline>","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:20.093723Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 84. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-15T09:12:21.295974Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-15T09:12:21.301053Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-15T09:12:23.869662Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:23.870206Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:23.873857Z","level":"info","event":"['cars_pipe_202604150859.pkl']","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:23.880720Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-15T09:12:23.936852Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:23.937540Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:23.938160Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:23.938626Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:12:25.938877Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7771, acc_std: 0.0074","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T09:12:54.854612Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7770, acc_std: 0.0036","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T09:13:08.482433Z","level":"info","event":"model: SVC, acc_mean: 0.7871, acc_std: 0.0042","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T09:13:08.482721Z","level":"info","event":"best model: SVC, accuracy: 0.7871","logger":"root","filename":"pipeline.py","lineno":121}
+{"timestamp":"2026-04-15T09:13:12.226863Z","level":"info","event":"Model is saved as /opt/airflow/data/models/cars_pipe_202604150913.pkl","logger":"root","filename":"pipeline.py","lineno":129}
+{"timestamp":"2026-04-15T09:13:12.232924Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-15T09:13:12.261863Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:13:12.262412Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:13:12.263107Z","level":"info","event":"Task operator:<Task(PythonOperator): pipeline>","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:00.288618Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 331. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-15T09:43:02.185733Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-15T09:43:02.376259Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-15T09:43:07.303416Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:07.322393Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:07.323229Z","level":"info","event":"['cars_pipe_202604150859.pkl', 'cars_pipe_202604150913.pkl']","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:07.320019Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-15T09:43:07.397906Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:07.398605Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:07.399167Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:07.399662Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:10.103437Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7771, acc_std: 0.0074","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T09:43:38.838722Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7792, acc_std: 0.0025","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T09:43:53.768799Z","level":"info","event":"model: SVC, acc_mean: 0.7871, acc_std: 0.0042","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T09:43:53.769031Z","level":"info","event":"best model: SVC, accuracy: 0.7871","logger":"root","filename":"pipeline.py","lineno":121}
+{"timestamp":"2026-04-15T09:43:57.694713Z","level":"info","event":"Model is saved as /opt/airflow/data/models/cars_pipe_202604150943.pkl","logger":"root","filename":"pipeline.py","lineno":129}
+{"timestamp":"2026-04-15T09:43:57.700194Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-15T09:43:57.747960Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:57.749050Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-15T09:43:57.749578Z","level":"info","event":"Task operator:<Task(PythonOperator): pipeline>","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:23.492061Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 75. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-15T10:13:25.357083Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-15T10:13:25.363052Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-15T10:13:28.828916Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:28.829688Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:28.853728Z","level":"info","event":"[]","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:28.843006Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-15T10:13:28.906113Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:28.907014Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:28.907917Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:28.908573Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:13:31.560741Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7771, acc_std: 0.0074","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T10:14:00.800829Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7784, acc_std: 0.0068","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T10:14:14.654658Z","level":"info","event":"model: SVC, acc_mean: 0.7871, acc_std: 0.0042","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T10:14:14.655075Z","level":"info","event":"best model: SVC, accuracy: 0.7871","logger":"root","filename":"pipeline.py","lineno":121}
+{"timestamp":"2026-04-15T10:14:18.696688Z","level":"info","event":"Model is saved as /opt/airflow/data/models/cars_pipe_202604151014.pkl","logger":"root","filename":"pipeline.py","lineno":129}
+{"timestamp":"2026-04-15T10:14:18.700176Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-15T10:14:18.727170Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:14:18.728040Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:14:18.728644Z","level":"info","event":"Task operator:<Task(PythonOperator): pipeline>","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:11.453318Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 84. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-15T10:24:12.743726Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-15T10:24:12.752331Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-15T10:24:15.713367Z","level":"info","event":"/opt/airflow","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:15.714033Z","level":"info","event":"/opt/airflow/data/models","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:15.719139Z","level":"info","event":"['cars_pipe_202604151014.pkl']","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:15.727107Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-15T10:24:15.780825Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:15.781701Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:15.782658Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:15.783636Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:24:17.345994Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7771, acc_std: 0.0074","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T10:24:46.091851Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7786, acc_std: 0.0047","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T10:24:59.555314Z","level":"info","event":"model: SVC, acc_mean: 0.7871, acc_std: 0.0042","logger":"root","filename":"pipeline.py","lineno":116}
+{"timestamp":"2026-04-15T10:24:59.555583Z","level":"info","event":"best model: SVC, accuracy: 0.7871","logger":"root","filename":"pipeline.py","lineno":121}
+{"timestamp":"2026-04-15T10:25:03.579403Z","level":"info","event":"Model is saved as /opt/airflow/data/models/cars_pipe_202604151025.pkl","logger":"root","filename":"pipeline.py","lineno":129}
+{"timestamp":"2026-04-15T10:25:03.589552Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-15T10:25:03.627123Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:25:03.627862Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-15T10:25:03.628563Z","level":"info","event":"Task operator:<Task(PythonOperator): pipeline>","logger":"task.stdout"}
